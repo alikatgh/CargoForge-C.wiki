@@ -58,9 +58,3 @@ Load Summary
 
   * **Placement Plan:** This section shows the final calculated `(X,Y)` coordinates for each piece of cargo on the deck.
   * **Load Summary:** This provides the key metrics for the loaded vessel. The most important value is the **Metacentric Height (GM)**. A positive GM indicates the vessel is stable.
-
-### Next Steps
-
-Now that you've run a simulation, you can create your own scenarios by learning about the **[[File Formats](https://www.google.com/search?q=file-formats)](https://www.google.com/search?q=file-formats)** or dive into the code by reading about the **[[Code Architecture](https://www.google.com/search?q=code-architecture)](https://www.google.com/search?q=code-architecture)**.
-
-```
