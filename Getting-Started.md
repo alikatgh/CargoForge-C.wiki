@@ -1,6 +1,5 @@
 This guide will walk you through downloading, compiling, and running your first simulation with CargoForge-C. 🚀
 
----
 ### Prerequisites
 
 Before you begin, make sure you have a standard C development environment installed, which includes:
