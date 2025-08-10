@@ -1,4 +1,3 @@
-````markdown
 # Getting Started
 
 This guide will walk you through downloading, compiling, and running your first simulation with CargoForge-C. 🚀
