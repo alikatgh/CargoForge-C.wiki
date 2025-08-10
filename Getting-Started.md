@@ -13,11 +13,11 @@ Before you begin, make sure you have a standard C development environment instal
 Open your terminal, navigate to the directory where you want to store the project, and clone the repository.
 
 ```bash
-git clone [https://github.com/your-username/CargoForge-C.git](https://github.com/your-username/CargoForge-C.git)
+git clone https://github.com/alikatgh/CargoForge-C.git
 cd CargoForge-C
 ````
 
-### \#\# Step 2: Build the Project
+### Step 2: Build the Project
 
 The project uses a `Makefile` that handles all compilation and linking for you. Simply run the `make` command from the project's root directory.
 
